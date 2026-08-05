@@ -15,4 +15,5 @@ pandas = "==2.1.2"
 matplotlib = "==3.8.1"
 seaborn = "==0.13.2"
 tqdm = ">=4.70.0,<5"
-pytorch = ">=2.0"  # training only (controllers/rl/train.py); inference is pure numpy
+osqp = ">=1.1.3,<2"
+scipy = ">=1.17.1,<2"
