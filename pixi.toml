@@ -1,0 +1,17 @@
+[workspace]
+authors = ["Pranav Unnikrishnan <pranav.unnikrishnan01@gmail.com>"]
+channels = ["conda-forge"]
+name = "controls_challenge"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = "3.11.*"
+numpy = ">=1.26.4,<2"
+onnxruntime = ">=1.26.0,<2"
+pandas = "==2.1.2"
+matplotlib = "==3.8.1"
+seaborn = "==0.13.2"
+tqdm = ">=4.70.0,<5"

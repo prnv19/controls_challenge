@@ -3,3 +3,6 @@ data/
 report.html
 models/tinyphysics_*.onnx
 *.swp
+# pixi environments
+.pixi/*
+!.pixi/config.toml
